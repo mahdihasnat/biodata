@@ -1,0 +1,72 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+% Formal biodata color palette
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{gold}{HTML}{B8860B}
+\definecolor{charcoal}{HTML}{2C2C2C}
+\definecolor{muted}{HTML}{6B7280}
+\definecolor{cream}{HTML}{FAF8F5}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+  % Formal top ornamental rules
+  {\color{navy}\rule{\textwidth}{2.2pt}}\\[3pt]
+  {\color{gold}\rule{\textwidth}{0.9pt}}\\[1.4em]
+
+  {\small\color{muted}\textsc{Personal \& Confidential}}\\[0.6em]
+  {\Huge\bfseries\color{navy} B I O D A T A}\\[0.5em]
+  {\normalsize\itshape\color{charcoal} Official Personal Profile \& Particulars}\\[1.2em]
+
+  {\color{gold}\rule{\textwidth}{0.9pt}}\\[3pt]
+  {\color{navy}\rule{\textwidth}{2.2pt}}
+\end{center}
+
+\vspace{2.2em}
+
+\begin{center}
+  {\large\color{charcoal}
+    Thank you for your keen interest in my personal particulars.\\[0.4em]
+    Please find the complete and official details below:
+  }
+\end{center}
+
+\vspace{1.8em}
+
+% Profile image
+\begin{center}
+  \setlength{\fboxsep}{6pt}
+  \setlength{\fboxrule}{2pt}
+  \fcolorbox{gold}{cream}{%
+    \includegraphics[width=0.9\textwidth]{image.jpg}%
+  }
+\end{center}
+
+\vspace{1.6em}
+
+\begin{center}
+  {\LARGE\bfseries\color{navy} ``Kaisa laga mera mazak?''}\\[0.9em]
+  {\normalsize\itshape\color{muted}
+    Thought you were getting a biodata, didn't you?
+  }
+\end{center}
+
+\vfill
+
+\begin{center}
+  {\color{gold}\rule{0.5\textwidth}{0.6pt}}\\[0.6em]
+  {\footnotesize\color{muted}
+    Strictly Confidential \quad$\cdot$\quad For Entertainment Purposes Only
+  }
+\end{center}
+
+\end{document}
